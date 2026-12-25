@@ -1,3 +1,6 @@
+shadow doesnt go away in fog
+ping stopped working
+
 add unit queue
 add overflow queue to bottom
 im thinking second march that has infinite slots  and units only move in if there in a slot open
